@@ -21,4 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/siddhijagtap2028-tech/LeetCode/tree/master/1095-find-in-mountain-array) |
+## Math
+|  |
+| ------- |
+| [3100-water-bottles-ii](https://github.com/siddhijagtap2028-tech/LeetCode/tree/master/3100-water-bottles-ii) |
+## Simulation
+|  |
+| ------- |
+| [3100-water-bottles-ii](https://github.com/siddhijagtap2028-tech/LeetCode/tree/master/3100-water-bottles-ii) |
 <!---LeetCode Topics End-->
